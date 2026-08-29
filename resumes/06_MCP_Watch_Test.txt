@@ -1,0 +1,2 @@
+This is a new resume created during MCP watch testing.
+Skills: Python, Django, MCP

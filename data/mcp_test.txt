@@ -1,0 +1,6 @@
+MCP Filesystem Server Test
+
+This file was created through the MCP write_file tool.
+
+Project: RAG Resume Matching Agent
+Purpose: MCP integration testing.

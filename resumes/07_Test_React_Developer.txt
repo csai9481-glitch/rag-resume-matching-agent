@@ -1,0 +1,11 @@
+Test React Developer
+Full Stack Developer
+
+Experience: 4 years
+
+Technical Skills:
+Python, React, JavaScript, FastAPI, PostgreSQL
+
+Professional Summary:
+Full stack developer with 4 years of experience building web applications
+using Python and React.
